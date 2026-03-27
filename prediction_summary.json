@@ -1,0 +1,13 @@
+{
+  "model_path": "d:\\House price prediction\\artifacts\\house_price_model.joblib",
+  "input_path": "d:\\House price prediction\\data\\sample_train.csv",
+  "output_path": "d:\\House price prediction\\predictions.csv",
+  "rows_scored": 300,
+  "missing_columns_filled": [],
+  "extra_columns_ignored": [],
+  "prediction_stats": {
+    "min": 118044.01126275881,
+    "max": 817253.6478462162,
+    "mean": 464033.2837399704
+  }
+}
